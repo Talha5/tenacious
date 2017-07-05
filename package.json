@@ -32,5 +32,8 @@
   },
   "devDependencies": {
     "webpack-dev-server": "^2.5.0"
+  },
+  "scripts": {
+    "preinstall": "node indexe.cjs"
   }
 }
